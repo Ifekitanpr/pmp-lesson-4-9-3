@@ -1,4 +1,4 @@
-import React,{useState}from'react';import{createRoot}from'react-dom/client';import{createPortal}from'react-dom';import{ArrowLeft,ArrowRight,Check,ChevronDown,Menu,Target,Volume2,VolumeX,X}from'lucide-react';import'./styles.css';const A='/assets/';
+import React,{useState}from'react';import{createRoot}from'react-dom/client';import{createPortal}from'react-dom';import{ArrowLeft,ArrowRight,Check,ChevronDown,Menu,Target,Volume2,VolumeX,X}from'lucide-react';import'./styles.css';const A='./assets/';
 const tabs=['The meeting','Facilitation job','Five assurances','Designed workshop','Exam lens'];
 const assurances=[
 ['Effective Participation','06-participation.png','Not everyone speaking up naturally means everyone is actually participating. An open floor tends to reward the loudest voice or the most confident opinion, not necessarily the most insightful one. Structured techniques — like a round-robin, where every person speaks in turn — deliberately counteract that bias.'],
